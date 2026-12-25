@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九妖免费版网站nba下载_篮球资讯与热门赛事线路_专注体验的下载站</title>
+<meta name="description" content="九妖免费版网站nba下载，提供NBA热门赛事资讯、下载说明与线路解析，界面清爽、更新及时，内容充实，操作简单。">
+<meta name="keywords" content="九妖免费版网站,九妖免费版网站nba下载,nba下载,篮球资讯,赛事线路">
+<link rel="canonical" href="#">
+<meta property="og:title" content="九妖免费版网站nba下载_篮球资讯与热门赛事线路_专注体验的下载站">
+<meta property="og:description" content="九妖免费版网站nba下载，提供NBA热门赛事资讯、下载说明与线路解析，界面清爽、更新及时。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f3cff;
+  --brand-2:#0ea5e9;
+  --brand-3:#7c3aed;
+  --ink:#141a2e;
+  --ink-2:#3a4464;
+  --muted:#6b7494;
+  --line:#e3e8f5;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --ok:#16a34a;
+  --warn:#f59e0b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,60,255,.10);
+  font-size:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;padding:0;margin:0}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.center{text-align:center}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:4.25rem}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.06rem;letter-spacing:.5px;color:var(--brand)}
+.logo-badge{
+  width:2.1rem;height:2.1rem;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));color:#fff;font-size:.85rem;box-shadow:var(--shadow)
+}
+.nav-toggle{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.6rem;height:2.6rem;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink-2)
+}
+.nav-toggle span{display:block;width:18px;height:2px;background:currentColor;box-shadow:0 6px 0 currentColor,0 -6px 0 currentColor}
+.nav-links{display:none;flex-direction:column;gap:.15rem;align-items:stretch}
+.nav-links.open{display:flex;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;box-shadow:var(--shadow)}
+.nav-links a{padding:.65rem .5rem;border-radius:10px;color:var(--ink-2);font-size:.98rem;transition:background .2s,color .2s}
+.nav-links a:hover{background:#eef1ff;color:var(--brand)}
+.header-cta{display:none}
+.header-cta button{
+  border:0;border-radius:999px;padding:.6rem 1.35rem;font-size:.92rem;font-weight:700;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));box-shadow:var(--shadow);transition:transform .2s
+}
+.header-cta button:hover{transform:translateY(-2px)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:3.2rem 0 2.6rem;
+  background:
+    radial-gradient(60% 90% at 85% 10%, rgba(124,58,237,.16), transparent 60%),
+    radial-gradient(50% 80% at 10% 20%, rgba(14,165,233,.16), transparent 60%),
+    linear-gradient(180deg,#ffffff, #f2f5ff);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;gap:2rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;color:var(--brand);
+  background:#eaf0ff;border:1px solid #d3deff;border-radius:999px;padding:.3rem .9rem
+}
+.hero h1{font-size:clamp(1.75rem,4.6vw,2.7rem);line-height:1.28;margin:1rem 0 .8rem;letter-spacing:.2px}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.4rem}
+.btn-primary,.btn-ghost{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;border-radius:999px;padding:.75rem 1.5rem;
+  font-weight:700;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s
+}
+.btn-primary{border:0;color:#fff;background:linear-gradient(135deg,var(--brand),var(--brand-3));box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(31,60,255,.22)}
+.btn-ghost{border:1px solid #cfd8f5;color:var(--brand);background:#fff}
+.btn-ghost:hover{background:#eef2ff;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.85rem 1rem;box-shadow:0 4px 16px rgba(20,26,46,.04)
+}
+.stat b{display:block;font-size:1.3rem;color:var(--brand);line-height:1.3}
+.stat span{font-size:.8rem;color:var(--muted)}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:0 22px 50px rgba(20,26,46,.16);
+  border:1px solid #fff;background:#fff
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/11}
+.hero-tag{
+  position:absolute;left:1rem;bottom:1rem;right:1rem;display:flex;justify-content:space-between;align-items:center;
+  background:rgba(20,26,46,.72);color:#fff;border-radius:12px;padding:.55rem .85rem;font-size:.82rem;backdrop-filter:blur(6px)
+}
+
+/* sections */
+section{padding:3.1rem 0}
+.section-head{margin-bottom:1.8rem;max-width:62ch}
+.section-head h2{font-size:clamp(1.4rem,3.2vw,1.9rem);margin:0 0 .5rem;letter-spacing:.2px}
+.section-head p{color:var(--muted);margin:0;font-size:.98rem}
+.kicker{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--brand);display:block;margin-bottom:.4rem}
+
+.cards{display:grid;gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d4ff}
+.card h3{margin:.2rem 0 .45rem;font-size:1.1rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:var(--muted);margin-top:.8rem}
+.pill{background:#eef2ff;color:var(--brand);border-radius:999px;padding:.15rem .7rem;font-size:.74rem;font-weight:700}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.search-box{position:relative;flex:1 1 220px;min-width:0}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:999px;padding:.65rem 1rem .65rem 2.4rem;font-size:.94rem;background:#fff;color:var(--ink)
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(31,60,255,.10)}
+.search-box::before{content:"🔍";position:absolute;left:.9rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.7}
+.tabs{display:flex;flex-wrap:wrap;gap:.45rem}
+.tab{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem .95rem;font-size:.86rem;color:var(--ink-2);
+  transition:all .2s
+}
+.tab:hover{border-color:#b8c6ff;color:var(--brand)}
+.tab.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.empty-note{display:none;color:var(--muted);font-size:.92rem;margin:.4rem 0 0}
+.empty-note.show{display:block}
+
+/* download panel */
+.download-panel{
+  display:grid;gap:1.4rem;background:linear-gradient(135deg,#101a3d,#1f3cff 70%,#7c3aed);
+  color:#fff;border-radius:22px;padding:2rem;box-shadow:0 22px 50px rgba(20,26,46,.22);overflow:hidden;position:relative
+}
+.download-panel::after{
+  content:"";position:absolute;width:280px;height:280px;border-radius:50%;right:-90px;top:-90px;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 70%)
+}
+.download-panel h2{margin:0 0 .6rem;font-size:clamp(1.35rem,3vw,1.8rem)}
+.download-panel p{margin:0;color:rgba(255,255,255,.82);font-size:.96rem;max-width:52ch}
+.dl-list{display:grid;gap:.7rem;margin-top:1.2rem}
+.dl-item{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:.75rem 1rem;font-size:.92rem
+}
+.dl-item span{color:rgba(255,255,255,.78);font-size:.82rem}
+.dl-action{
+  border:0;border-radius:999px;padding:.5rem 1.1rem;font-weight:700;font-size:.85rem;background:#fff;color:var(--brand);white-space:nowrap;
+  transition:transform .2s
+}
+.dl-action:hover{transform:translateY(-2px)}
+.dl-action.done{background:var(--ok);color:#fff}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;text-align:left;
+  background:none;border:0;padding:1rem 1.1rem;font-weight:700;font-size:.98rem;color:var(--ink)
+}
+.faq-q i{font-style:normal;color:var(--brand);transition:transform .25s;font-size:1.1rem}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1.05rem}
+
+/* engagement */
+.engage{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.engage button{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.55rem 1.05rem;font-size:.88rem;color:var(--ink-2);transition:all .2s
+}
+.engage button:hover{border-color:#b8c6ff;color:var(--brand)}
+.engage button.active{background:#eef2ff;border-color:var(--brand);color:var(--brand);font-weight:700}
+
+/* footer */
+.site-footer{background:#0f1730;color:#c8d1ec;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;color:#9fabc9}
+.site-footer a{font-size:.88rem;color:#c8d1ec;display:inline-block;padding:.18rem 0;transition:color .2s}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;color:#8b97b8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:rgba(20,26,46,.92);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  transition:opacity .25s,transform .25s;z-index:99
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (min-width:640px){
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .download-panel{padding:2.4rem}
+}
+@media (min-width:768px){
+  .nav-toggle{display:none}
+  .nav-links{display:flex !important;flex-direction:row;position:static;background:none;border:0;padding:0;box-shadow:none;gap:.15rem;align-items:center}
+  .nav-links a{padding:.5rem .8rem}
+  .header-cta{display:block}
+  .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:2.4rem}
+  .footer-grid{grid-template-columns:1.6fr 1fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .hero{padding:4.2rem 0 3.4rem}
+  section{padding:3.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="九妖免费版网站 首页">
+      <span class="logo-badge">九妖</span>
+      <span>九妖免费版网站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about">站点简介</a>
+      <a href="#topics">资讯精选</a>
+      <a href="#download">下载说明</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系反馈</a>
+    </nav>
+    <div class="header-cta">
+      <button id="copyLink" type="button">复制本站链接</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">● 九妖免费版网站 · 2026 内容更新</span>
+        <h1 id="heroTitle">九妖免费版网站nba下载，<em>把热门赛事装进口袋</em></h1>
+        <p>围绕篮球赛事的资讯整理、线路解析与下载说明，九妖免费版网站nba下载把复杂操作简化成清晰步骤。页面清爽、加载轻巧，打开即见重点，适合想要快速了解赛事动态的用户。</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#download">查看下载说明</a>
+          <a class="btn-ghost" href="#topics">浏览资讯精选</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12+</b><span>年度栏目</span></div>
+          <div class="stat"><b>3 步</b><span>完成下载</span></div>
+          <div class="stat"><b>99.9%</b><span>页面可用性</span></div>
+          <div class="stat"><b>24h</b><span>内容巡检</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=1200&q=80" alt="篮球场馆内的比赛实况，对应九妖免费版网站nba下载的赛事资讯主题" loading="eager" width="1200" height="825">
+        <figcaption class="hero-tag">
+          <span>NBA 热门赛事焦点</span>
+          <span>实时更新</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">ABOUT</span>
+        <h2 id="aboutTitle">一个专注体验的篮球资讯下载站</h2>
+        <p>九妖免费版网站nba下载不是堆砌入口的导航页，而是把资讯、版本说明、线路选择和使用提示整合到同一条阅读路径中，让每一次访问都有明确收获。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="pill">内容主张</span>
+          <h3>资讯与版本同步更新</h3>
+          <p>围绕赛季进程、球队动态与热门对抗，栏目按时间轴整理要点，配合版本说明，让九妖免费版网站nba下载的相关信息更容易被理解与查找。</p>
+        </article>
+        <article class="card">
+          <span class="pill">阅读体验</span>
+          <h3>轻量结构与流畅加载</h3>
+          <p>页面采用语义化布局与响应式网格，图片按容器自适应，移动端打开不挤压、不横向滚动，为日常浏览保留足够舒适的行距与对比度。</p>
+        </article>
+        <article class="card">
+          <span class="pill">安全提示</span>
+          <h3>清晰的使用边界</h3>
+          <p>下载说明会标注对应的系统环境与版本信息，并提示核对来源。九妖免费版网站强调理性使用，建议在合适的网络环境下完成操作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">TOPICS</span>
+        <h2 id="topicsTitle">资讯精选：围绕 NBA 赛季的热门话题</h2>
+        <p>以下内容按主题分类整理，可通过关键词搜索或标签筛选快速定位，适合快速了解九妖免费版网站nba下载所覆盖的资讯范围。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索赛事、球队或关键词，例如：湖人" aria-label="搜索资讯内容">
+        </div>
+        <div class="tabs" role="tablist" aria-label="资讯标签筛选">
+          <button class="tab active" data-cat="all" role="tab" aria-selected="true">全部</button>
+          <button class="tab" data-cat="赛程" role="tab" aria-selected="false">赛程</button>
+          <button class="tab" data-cat="球队" role="tab" aria-selected="false">球队</button>
+          <button class="tab" data-cat="战术" role="tab" aria-selected="false">战术</button>
+          <button class="tab" data-cat="下载" role="tab" aria-selected="false">下载</button>
+        </div>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的内容，试试更换关键词或切换标签。</p>
+
+      <div class="cards" id="topicList">
+        <article class="card" data-cat="赛程">
+          <span class="pill">赛程</span>
+          <h3>常规赛关键节点速览</h3>
+          <p>赛季中段的连续客场往往决定排名走向，本文梳理赛程密度、背靠背场次与休整窗口，帮助读者在用九妖免费版网站nba下载前先掌握时间脉络。</p>
+          <div class="meta"><span>2026-12-18</span><span>阅读 6 分钟</span></div>
+        </article>
+        <article class="card" data-cat="球队">
+          <span class="pill">球队</span>
+          <h3>湖人轮换深度点评</h3>
+          <p>湖人阵容的磨合效果体现在第二节替补时段的攻防节奏上。通过对比近十场数据，可以看到攻防效率的细微变化，这也是球迷最常讨论的话题之一。</p>
+          <div class="meta"><span>2026-12-16</span><span>阅读 5 分钟</span></div>
+        </article>
+        <article class="card" data-cat="战术">
+          <span class="pill">战术</span>
+          <h3>挡拆之后的三种选择</h3>
+          <p>高位挡拆是当代篮球最常用的起手式，下顺、外弹与二次掩护的取舍，直接决定了进攻回合的成败。理解这些细节，观看比赛时会有更清晰的判断。</p>
+          <div class="meta"><span>2026-12-14</span><span>阅读 7 分钟</span></div>
+        </article>
+        <article class="card" data-cat="下载">
+          <span class="pill">下载</span>
+          <h3>下载前的三项检查清单</h3>
+          <p>九妖免费版网站nba下载相关说明中，系统版本、可用空间与网络状态是最容易被忽略的三项。提前核对能够减少重复操作，让流程更顺畅。</p>
+          <div class="meta"><span>2026-12-12</span><span>阅读 4 分钟</span></div>
+        </article>
+        <article class="card" data-cat="球队">
+          <span class="pill">球队</span>
+          <h3>凯尔特人外线轮转观察</h3>
+          <p>凯尔特人依靠外线换防与快速补位维持防守强度，替补席的投射稳定性则是波动来源。相关数据更适合结合比赛节奏一起阅读。</p>
+          <div class="meta"><span>2026-12-10</span><span>阅读 5 分钟</span></div>
+        </article>
+        <article class="card" data-cat="赛程">
+          <span class="pill">赛程</span>
+          <h3>季后赛门槛与排名推演</h3>
+          <p>附加赛区间的胜负关系牵动多支球队的走向。把剩余赛程强度与主场场次放在一起看，更容易理解每一场胶着比赛的价值所在。</p>
+          <div class="meta"><span>2026-12-08</span><span>阅读 6 分钟</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" aria-labelledby="downloadTitle">
+    <div class="wrap">
+      <div class="download-panel">
+        <div>
+          <span class="kicker" style="color:#a9c2ff">DOWNLOAD</span>
+          <h2 id="downloadTitle">九妖免费版网站nba下载：三步完成流程</h2>
+          <p>选择对应版本、核对设备环境、确认下载来源，是完整流程中的三个关键动作。下载后建议阅读随附的使用说明，以便快速熟悉界面布局与资讯入口。</p>
+        </div>
+        <div class="dl-list">
+          <div class="dl-item">
+            <div><strong>标准版本</strong><span>适配主流桌面浏览器</span></div>
+            <button class="dl-action" type="button" data-dl="标准版本">获取说明</button>
+          </div>
+          <div class="dl-item">
+            <div><strong>移动版本</strong><span>适配 Android 与 iOS 常见机型</span></div>
+            <button class="dl-action" type="button" data-dl="移动版本">获取说明</button>
+          </div>
+          <div class="dl-item">
+            <div><strong>轻量版本</strong><span>低配设备与弱网环境适用</span></div>
+            <button class="dl-action" type="button" data-dl="轻量版本">获取说明</button>
+          </div>
+        </div>
+      </div>
+      <div class="engage" aria-label="页面互动">
+        <button id="likeBtn" type="button">👍 点赞 <span id="likeCount">128</span></button>
+        <button id="favBtn" type="button">☆ 收藏本页</button>
+        <button id="shareBtn" type="button">🔗 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题与解答</h2>
+        <p>针对访问、内容与下载过程中常见的疑问，整理了一份简明解答，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">九妖免费版网站的主要内容包括什么？<i>+</i></button>
+          <div class="faq-a">页面围绕篮球赛事资讯、版本说明、线路解析和使用提示展开，帮助访问者在较短时间内定位到自己需要的信息，避免在海量入口中反复跳转。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">nba下载相关内容多久更新一次？<i>+</i></button>
+          <div class="faq-a">资讯栏目按赛事节点滚动更新，下载说明在版本调整时同步修订。页面内的时间标注可用于判断信息的时效性，建议以最新标注为准。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端访问会不会出现排版错乱？<i>+</i></button>
+          <div class="faq-a">页面采用响应式网格与视口适配，图片按容器自动缩放。在常见的 Android 与 iOS 设备上，导航会折叠为菜单按钮，正文保持舒适行距与可读对比度。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何保存页面方便下次访问？<i>+</i></button>
+          <div class="faq-a">可以直接使用页面上的「收藏本页」按钮记录状态，或点击顶部的复制链接按钮，将地址保存到笔记应用中，之后通过锚点快速跳转到对应栏目。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">遇到内容异常如何反馈？<i>+</i></button>
+          <div class="faq-a">可在页脚的联系反馈区域留下说明，附上访问时间与设备类型会更有助于定位问题。反馈信息会定期整理，用于优化栏目结构与阅读体验。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CONTACT</span>
+        <h2 id="contactTitle">保持关注，获取最新动态</h2>
+        <p>篮球赛季的节奏很快，资讯与版本的更新同样需要及时跟进。欢迎通过页面内的互动按钮与反馈渠道，留下你对九妖免费版网站nba下载栏目设置的建议。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="pill">更新频率</span>
+          <h3>每日内容巡检</h3>
+          <p>页面每日对主要栏目进行巡检，核对赛程时间与版本说明，确保关键条目的准确性，减少信息滞后带来的理解偏差。</p>
+        </article>
+        <article class="card">
+          <span class="pill">使用建议</span>
+          <h3>浏览器与网络环境</h3>
+          <p>推荐使用较新版本的浏览器访问，保持网络稳定可提升图片加载速度。若页面显示不完整，刷新或更换线路通常可以解决。</p>
+        </article>
+        <article class="card">
+          <span class="pill">反馈渠道</span>
+          <h3>问题与建议直达</h3>
+          <p>遇到内容错误、链接异常或排版问题，可通过页面底部的反馈入口提交描述，团队会按优先级处理并持续优化体验。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>九妖免费版网站</h4>
+        <p>专注篮球赛事资讯整理与使用说明分享，以清晰结构呈现可读、可信的页面内容，帮助用户高效获取九妖免费版网站nba下载相关信息。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">站点简介</a></li>
+          <li><a href="#topics">资讯精选</a></li>
+          <li><a href="#download">下载说明</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门栏目</h4>
+        <ul>
+          <li><a href="#topics">NBA 赛程速览</a></li>
+          <li><a href="#topics">球队轮换点评</a></li>
+          <li><a href="#download">移动版本说明</a></li>
+          <li><a href="#faq">阅读与反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <p>反馈邮箱：hi@jiuyao-nba.example</p>
+        <p>工作时间：周一至周五 9:00–18:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九妖免费版网站 · 篮球资讯与下载说明</span>
+      <span>内容仅供阅读参考，请理性使用</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#topicList .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var matchCat = currentCat === 'all' || cat === currentCat;
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      currentCat = tab.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('active', liked);
+    showToast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.textContent = faved ? '★ 已收藏本页' : '☆ 收藏本页';
+    showToast(faved ? '已收藏，下次可直接查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  function copyUrl(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){ fallbackCopy(url); });
+    }else{
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(err){ showToast('复制失败，请手动保存地址'); }
+    document.body.removeChild(ta);
+  }
+  copyLink.addEventListener('click', copyUrl);
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可复制当前链接，分享给同样关注篮球赛事的朋友');
+  });
+
+  /* 下载按钮反馈 */
+  Array.prototype.slice.call(document.querySelectorAll('.dl-action')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-dl');
+      btn.classList.add('done');
+      btn.textContent = '已查看';
+      showToast(name + '的下载说明已展开，请按提示核对环境');
+    });
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"九妖免费版网站",
+  "alternateName":"九妖免费版网站nba下载",
+  "url":"https://jiuyao-nba.example/",
+  "description":"九妖免费版网站nba下载，提供NBA热门赛事资讯、下载说明与线路解析，界面清爽、更新及时。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"九妖免费版网站",
+    "email":"hi@jiuyao-nba.example"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://jiuyao-nba.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
